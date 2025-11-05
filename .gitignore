@@ -1,0 +1,25 @@
+# Base de données SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Fichiers de build Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Fichiers de test
+*.test
+*.out
+
+# Fichiers de dépendances
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
